@@ -4,7 +4,7 @@
         <title>daze by days</title>
         <link rel="stylesheet" href="input.css">
         <link rel="stylesheet" href="output.css">
-        <script src="https://cdn.tailwindcss.com"></script>
+
 
         <style>
 
@@ -12,10 +12,30 @@
     </head>
 
     <body class="bg-mauve-700">
-        <h1 class="text-5xl text-center mt-3 p-3" style="font-family: Daydream;">daze by days</h1>
-        <h6 style="font-family: Pirkkala;"></h6>
-        <div>
+        <h1 class="text-5xl text-center text-mauve-900 mt-3 p-3" style="font-family: Daydream;">daze by days</h1>
+        <h6 class="text-xl text-center text-mauve-900" style="font-family: Pirkkala;">a to-do list so you don't get dazed by it all</h6>
+        <div class="container mt-4">
+            <div class="box-1 border-4 border-mauve-900 rounded-lg bg-mauve-600">
+                <div class="mx-3">
+                    <div>
+                    <h2 class="text-5xl text-mauve-900 text-center mt-3" style="font-family: Pirkkala;">do things!</h2>
+                    </div>
+                    <div class="text-5xl mx-3 mt-2 underline text-mauve-900 hover:text-mauve-800" style="font-family: Pirkkala;">
+                        + add new task
+                    </div>
+                </div>
+            </div>
 
+            <div class="box-2 border-4 border-mauve-900 rounded-lg bg-mauve-600">
+                <div class="mx-3">
+                    <div>
+                        <h2 class="text-5xl text-mauve-900 text-center mt-3" style="font-family: Pirkkala;">details</h2>
+                    </div>
+                    <div class="box-2-1 bg-mauve-700 rounded-2xl">
+                        <textarea style="font-family: Pirkkala;" placeholder="write notes here..."></textarea>
+                    </div>
+                </div>
+            </div>
         </div>
 
         <div>
@@ -23,3 +43,4 @@
         </div>
     </body>
 </html>
+
