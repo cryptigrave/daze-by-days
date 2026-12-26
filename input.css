@@ -9,3 +9,47 @@
     font-family: Pirkkala;
     src: url(assets/pirkkala.ttf);
 }
+
+
+.containerone {
+    display: flex;
+
+    padding: 15px;
+    height: 200px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.containertwo {
+    display: flex;
+    column-gap: 15px;
+    padding: 15px;
+    height: 600px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.containerthree {
+    display: flex;
+    column-gap: 15px;
+    padding: 15px;
+    height: 150px;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+.box-1 {
+    margin-left: 10px;
+    height: 600px;
+    width: 700px;
+}
+
+.no-scrollbar {
+    overflow: none;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
